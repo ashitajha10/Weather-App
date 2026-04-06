@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Weather App</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css" integrity="sha512-Kc323vGBEqzTmouAECnVceyQqyqdsSiqLQISBL29aUW4U/M7pSPA/gEUZQqv1cwx4OnYxTxve5UMg5GT6L4JJg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="weather-app">
+        <div class="search">
+            <form class="search-form">
+                <div class="search-input-wrapper">
+                    <i class="fa-solid fa-location-dot location-icon"></i>
+                    <input type="text" placeholder="Enter City..." class="city-input"/>
+                </div>
+                <button class="search-btn" type="submit">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+            </form>
+        </div>
+
+        <div class="weather-content hidden" id="weather-content">
+            <div class="city-date-info">
+                <h2 class="city">New Delhi</h2>
+                <p class="date">10 Oct 2024</p>
+            </div>
+
+            <div class="temp-info">
+                <div class="description" id="description-icon">
+                    <i class="fa-solid fa-sun"></i>
+                </div>
+                <div class="temp-container">
+                    <div class="temp">23°</div>
+                    <span class="description-text">Clear Sky</span>
+                </div>
+            </div>
+
+            <div class="additional-info-wrapper">
+                <div class="additional-info">
+                    <div class="info-card wind-info">
+                        <i class="fa-solid fa-wind"></i>
+                        <div>
+                            <p class="info-label">Wind</p>
+                            <h3 class="wind-speed">4.2 km/h</h3>
+                        </div>
+                    </div>
+                    <div class="info-card humidity-info">
+                        <i class="fa-solid fa-droplet"></i>
+                        <div>
+                            <p class="info-label">Humidity</p>
+                            <h3 class="humidity">54%</h3>
+                        </div>
+                    </div>
+                    <div class="info-card visibility-info">
+                        <i class="fa-solid fa-eye"></i>
+                        <div>
+                            <p class="info-label">Visibility</p>
+                            <h3 class="visibility-distance">10 km</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Initial/Error State -->
+        <div class="message-container" id="message-container">
+            Fetching local weather...
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
